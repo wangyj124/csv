@@ -7,12 +7,25 @@
 
 ## Linux 部署
 
+推荐继续使用已有 conda 环境：
+
 ```bash
 conda activate csv
 python -m pip install uv
 uv pip install -e .
 uvicorn api:app --host 0.0.0.0 --port 8000
 ```
+
+如果不用 conda，也可以使用 uv 创建虚拟环境：
+
+```bash
+uv venv --python 3.11
+source .venv/bin/activate
+uv pip install -e .
+uvicorn api:app --host 0.0.0.0 --port 8000
+```
+
+不要在没有激活 `.venv` 或 `csv` 环境的情况下启动服务，避免依赖装到错误环境。
 
 启动后访问：
 
