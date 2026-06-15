@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+runs/
+uvicorn_test.*.log
+*.csv
+
+*_拟合参数.xlsx
+*_拟合曲线.pdf
+*_自定义区间_拟合参数.xlsx
+*_自定义区间_拟合曲线.pdf
+*_开闭区间_拟合参数.xlsx
+*_开闭区间_拟合曲线.pdf
+*_旧写法兼容_拟合参数.xlsx
